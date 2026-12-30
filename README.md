@@ -238,8 +238,8 @@ SustainBharat aims to support monitoring of relevant United Nations Sustainable 
 
 | Name | Responsibility |
 |---|---|
-| Subham | Backend Development, AI/ML & Data Processing |
-| Subhangini | Frontend Development & Dashboard UI |
+| Subham Samantaray| Backend Development, AI/ML & Data Processing |
+| Subhangini Sahoo | Frontend Development & Dashboard UI |
 
 ---
 
